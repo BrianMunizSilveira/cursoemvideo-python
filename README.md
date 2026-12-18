@@ -53,6 +53,18 @@ Além do código, mantenho anotações de estudo de cada aula e transcrevo o
 essencial à mão no caderno — é assim que o conteúdo fixa para mim. Este
 repositório guarda a parte prática: o código funcionando.
 
+## Atividade do repositório
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BrianMunizSilveira/BrianMunizSilveira/main/glancecard/cursoemvideo-python-dark.svg">
+  <img src="https://raw.githubusercontent.com/BrianMunizSilveira/BrianMunizSilveira/main/glancecard/cursoemvideo-python-light.svg" width="880" alt="Atividade do repositório cursoemvideo-python">
+</picture><br>
+<sub>Feito com <a href="https://github.com/gfazioli/glancecard">glancecard</a> · atualizado diariamente</sub>
+
+</div>
+
 ## Créditos
 
 Curso de Python 3 do Curso em Vídeo, ministrado pelo professor
