@@ -32,11 +32,10 @@ mesmo padrão.
 
 ## Como os arquivos são nomeados
 
-- Exercícios: `ex023-separando-digitos-de-um-numero.py`
-- Aulas: `aula09-manipulando-textos.py`
+- Exercícios: `ex001.py`, `ex002.py`, … `ex23.py` (variações ganham sufixo, como `ex014b.py`)
+- Aulas: `aula06a.py`, `aula07a.py`, `aula08a.py`, `aula09.py`
 
-O número mantém a ordem do curso e o nome diz o que o código faz, sem
-precisar abrir o arquivo.
+O número mantém a ordem do curso, na mesma numeração dos exercícios e das aulas.
 
 ## Como executar
 
@@ -44,7 +43,7 @@ Com o Python 3 instalado, rode o arquivo desejado a partir da raiz do
 repositório. Por exemplo:
 
 ```bash
-python mundo-01/exercicios/ex023-separando-digitos-de-um-numero.py
+python mundo-01/exercicios/ex23.py
 ```
 
 ## Anotações
